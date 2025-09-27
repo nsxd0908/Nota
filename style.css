@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(75, 73, 73);
+}
+
+
+nav{
+    display: flex;
+    justify-content: center;
+    
+}
+
+input{
+    width: 500px;
+    outline: none;
+    height: 20px;
+    border-radius: 3px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    
+}
+
+.tarea{
+    flex-grow: 1;
+    flex-basis: 300px;
+
+    display: flex;
+    background-color: #fff;
+    border-radius: 5px;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-right: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Boton{
+    border: none;
+    color: #fff;
+    align-items: left;
+    justify-content: left;
+    display: flex;
+    height: 30px;
+    width: 50px;
+   
+
+}
+
+#nombres {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
